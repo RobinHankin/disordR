@@ -58,10 +58,12 @@
 \alias{jitter,disord-method}
 \title{Miscellaneous functions}
 \description{
-
 This page documents various functions that work for disords, and I will
 add to these from time to time as I add new functions that make sense
 for disord objects (or identify functions that break disord discipline).
+}
+\details{
+
 Functions like \code{sin()} and \code{abs()} work as expected: they take
 and return \code{disord} objects with the same hash as \code{x} (which
 means that idiom like \code{x + sin(x)} is accepted).  However, there
@@ -104,11 +106,12 @@ are a few functions that are a little more involved:
   elements, and returns a \code{disord} object with the correct hash
   code.
 }
-}
+
+  }
 \value{Returns a disord}
 \author{Robin K. S. Hankin}
 \note{
-
+  
 Some functionality is not yet implemented.  Factors, lists, and named
 vectors do not behave entirely consistently in the package;
 \code{paste()} gives inconsistent results when called with disords.
