@@ -56,7 +56,7 @@ Robin K. S. Hankin
 disord(c(3,3,3,3,3))             # default is drop=TRUE
 #> [1] 3 3 3 3 3
 disord(c(3,3,3,3,3),drop=FALSE)  # retains disord class
-#> A disord object with hash 2db2250fab9b505f27c11bc0d3ddcc2782c24611 and elements
+#> A disord object with hash a9c7bd90be9b17614cf4b53852aed34c26f1199b and elements
 #> [1] 3 3 3 3 3
 #> (in some order)
 
@@ -66,7 +66,7 @@ drop(disord(c(3,3,3,3),drop=FALSE))
 ## In extraction, argument drop discards disorderliness when possible:
 a <- rdis()
 a
-#> A disord object with hash 03a0af10c9382b3ff8cebeda4d02786fd5390e02 and elements
+#> A disord object with hash 106af2cd7cb9ba0e88a6d76e857208eb2fc1811d and elements
 #> [1] 2 8 1 1 7 6 9 2 6
 #> (in some order)
 a[] <- 6 # a becomes a vector

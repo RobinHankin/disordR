@@ -32,11 +32,11 @@ preserved in the returned value.
 
 ``` r
 rdis() > 4
-#> A disord object with hash 39b82a655093bb3909d4be4f2f78c2b11a3e7425 and elements
+#> A disord object with hash dda2d0af24baf7a0916cb49e87b6738f68354391 and elements
 #> [1] FALSE  TRUE  TRUE  TRUE FALSE  TRUE FALSE FALSE FALSE
 #> (in some order)
 rdis() > 1000
-#> A disord object with hash 53e846834abebaee8c8a664c066ee8cf5d755de0 and elements
+#> A disord object with hash 10c71f0764c2ed031142f6a205a071a25327eaa0 and elements
 #> [1] FALSE FALSE FALSE FALSE FALSE FALSE FALSE FALSE FALSE
 #> (in some order)
 ```

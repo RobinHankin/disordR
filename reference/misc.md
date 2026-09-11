@@ -3,6 +3,75 @@
 This page documents various functions that work for disords, and I will
 add to these from time to time as I add new functions that make sense
 for disord objects (or identify functions that break disord discipline).
+
+## Usage
+
+``` r
+# S4 method for class 'disord'
+length(x)
+# S4 method for class 'disord'
+sort(x, decreasing = FALSE, ...)
+# S4 method for class 'disord'
+rev(x)
+# S4 method for class 'disord'
+sapply(X, FUN, ..., simplify = TRUE, USE.NAMES = TRUE)
+# S4 method for class 'disord'
+lapply(X, FUN, ...)
+# S4 method for class 'disord,ANY'
+match(x, table, nomatch = NA_integer_, incomparables = NULL)
+# S4 method for class 'ANY,disord'
+match(x, table, nomatch = NA_integer_, incomparables = NULL)
+# S4 method for class 'disord,disord'
+match(x, table, nomatch = NA_integer_, incomparables = NULL)
+# S4 method for class 'disord'
+unlist(x, recursive = TRUE)
+# S4 method for class 'disord'
+diff(x, ...)
+# S4 method for class 'disord'
+jitter(x, factor=1, amount=NULL)
+binder(x,y)
+```
+
+## Arguments
+
+- x, y, X:
+
+  A `disord` or `disindex` object
+
+- table:
+
+  Target table for matching
+
+- nomatch:
+
+  The value to be returned in the case when no match is found
+
+- incomparables:
+
+  A vector of values that cannot be matched
+
+- FUN:
+
+  The function to be applied
+
+- decreasing:
+
+  Logical indicating if the sort order should be decreasing
+
+- recursive, simplify, USE.NAMES:
+
+  Standard options passed to base functions
+
+- factor, amount:
+
+  Passed to `jitter()`
+
+- ...:
+
+  Further arguments passed to underlying methods
+
+## Details
+
 Functions like [`sin()`](https://rdrr.io/r/base/Trig.html) and
 [`abs()`](https://rdrr.io/r/base/MathFun.html) work as expected: they
 take and return `disord` objects with the same hash as `x` (which means
@@ -94,7 +163,7 @@ has not been explicitly called.
 ``` r
 a <- disord(c(a=1,b=2,c=7))
 a
-#> A disord object with hash 07f757cda89a24c44bba8de915b5a4d1579ddd9b and elements
+#> A disord object with hash 25851c88b4618fcb86dcdc37259badbbd0186e6d and elements
 #> [1] 1 2 7
 #> (in some order)
 names(a)
@@ -102,7 +171,7 @@ names(a)
 length(a)
 #> [1] 3
 sqrt(a)
-#> A disord object with hash 07f757cda89a24c44bba8de915b5a4d1579ddd9b and elements
+#> A disord object with hash 25851c88b4618fcb86dcdc37259badbbd0186e6d and elements
 #> [1] 1.000000 1.414214 2.645751
 #> (in some order)
 
@@ -112,12 +181,12 @@ sqrt(a)
 
 l <- disord(list(3, 6:9, 1:10))  
 sapply(l, length)
-#> A disord object with hash ce4e8418f31007ff2edbfe32eb02fc27b8354df0 and elements
+#> A disord object with hash c052cb4aa9cd4011a681898987a65e44b9b81458 and elements
 #> [1]  1  4 10
 #> (in some order)
 
 unlist(l)
-#> A disord object with hash a350111abc7decf4bf6a99dfeb124936171e38a7 and elements
+#> A disord object with hash 8cfe47ac829367fb0012835a6521654ce4f1558e and elements
 #>  [1]  3  6  7  8  9  1  2  3  4  5  6  7  8  9 10
 #> (in some order)
 

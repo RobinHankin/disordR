@@ -37,7 +37,7 @@ Robin K. S. Hankin
 
 ``` r
 summary(rdis(1000))
-#> a disord object with hash 6f4e147519ea9ca48d87746ccb29b00a93cc6941 
+#> a disord object with hash c848d3e2d90e0dad8bb4eff9c3786ca8c09085bf 
 #> 
 #>    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
 #>     4.0   233.5   486.0   490.3   746.2   998.0 

@@ -88,16 +88,16 @@ Robin K. S. Hankin
 ``` r
 
 (a <- rdis())
-#> A disord object with hash 93d3a823cadf5603c2fc1889b6dc1d451bf8ffd1 and elements
+#> A disord object with hash 19c533252a7e15ae84db332a3bb45345fd6e2e00 and elements
 #> [1] 1 6 2 3 1 9 2 5 8
 #> (in some order)
 (b <- rdis())
-#> A disord object with hash c3a6cd25d0e3d6bc6b0ede1621ff7f454495be0a and elements
+#> A disord object with hash 992d0061c0f1ab640d332d8bbb120aec892646bf and elements
 #> [1] 3 3 2 7 3 6 4 1 7
 #> (in some order)
 
 a + 2*a + 2^a  # fine
-#> A disord object with hash 93d3a823cadf5603c2fc1889b6dc1d451bf8ffd1 and elements
+#> A disord object with hash 19c533252a7e15ae84db332a3bb45345fd6e2e00 and elements
 #> [1]   5  82  10  17   5 539  10  47 280
 #> (in some order)
 # a + b # this would give an error if executed

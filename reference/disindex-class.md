@@ -35,21 +35,21 @@ Robin K. S. Hankin
 
 
 (x <- disord(c(1,2,1,2,2,7)))
-#> A disord object with hash b9f873ebfa0aab7f6fa6f27dc3a085478b0ecd01 and elements
+#> A disord object with hash d2d29da78be46fc5bd216338bbfa50fac66d2293 and elements
 #> [1] 1 2 1 2 2 7
 #> (in some order)
 
 x==2
-#> A disord object with hash b9f873ebfa0aab7f6fa6f27dc3a085478b0ecd01 and elements
+#> A disord object with hash d2d29da78be46fc5bd216338bbfa50fac66d2293 and elements
 #> [1] FALSE  TRUE FALSE  TRUE  TRUE FALSE
 #> (in some order)
 w <- which(x==2)
 w
-#> A disind object with hash b9f873ebfa0aab7f6fa6f27dc3a085478b0ecd01 and 3 (implementation-specific) elements
+#> A disind object with hash d2d29da78be46fc5bd216338bbfa50fac66d2293 and 3 (implementation-specific) elements
 
 x[w] <- 100
 x
-#> A disord object with hash 1b5ceed1c30a63ea4d39806ba542cbd0efc8855a and elements
+#> A disord object with hash 6b7a674814456e7eda84aaf5cb7b15b9e5340860 and elements
 #> [1]   1 100   1 100 100   7
 #> (in some order)
 

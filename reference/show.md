@@ -31,17 +31,17 @@ Robin K. S. Hankin
 
 ``` r
 print(rdis())
-#> A disord object with hash a9520f5fbc4cd84375dbb14235e02d7735ad23d8 and elements
+#> A disord object with hash af6a44adb9c53ebc0cc942ab995b31c91c7aa0ce and elements
 #> [1] 4 1 9 2 7 3 8 3 1
 #> (in some order)
 
 a <- rdis()
 print(a)
-#> A disord object with hash 61dc2aecd4cb577976aa42d076176df4477d5d6a and elements
+#> A disord object with hash 7df10f664e8a5776149760e3ef4d7d4dac6ae9fc and elements
 #> [1] 1 9 5 2 8 2 4 5 7
 #> (in some order)
 print(a+100)  # same hash code
-#> A disord object with hash 61dc2aecd4cb577976aa42d076176df4477d5d6a and elements
+#> A disord object with hash 7df10f664e8a5776149760e3ef4d7d4dac6ae9fc and elements
 #> [1] 101 109 105 102 108 102 104 105 107
 #> (in some order)
 ```

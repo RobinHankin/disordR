@@ -13,7 +13,7 @@ library("disordR")
 (d <- disord(c(4,6,1,2,3,4,5,1)))
 ```
 
-    ## A disord object with hash a44b8ffa2dd7bfb8f29e69e02c01678f8685cb7f and elements
+    ## A disord object with hash 2e68f47dc986da907922998c4a26389c6887660a and elements
     ## [1] 4 6 1 2 3 4 5 1
     ## (in some order)
 
@@ -30,7 +30,7 @@ Thus:
 d
 ```
 
-    ## A disord object with hash a44b8ffa2dd7bfb8f29e69e02c01678f8685cb7f and elements
+    ## A disord object with hash 2e68f47dc986da907922998c4a26389c6887660a and elements
     ## [1] 4 6 1 2 3 4 5 1
     ## (in some order)
 
@@ -39,7 +39,7 @@ d
 d[ind]
 ```
 
-    ## A disord object with hash e0988fb010accb0a08a94a83d4ed8a9ab3f7d48b and elements
+    ## A disord object with hash 6ee582a45b23b093dd1b89cce0837d0d10994ea7 and elements
     ## [1] 6 5
     ## (in some order)
 
@@ -49,7 +49,7 @@ d[ind] <- 99
 d
 ```
 
-    ## A disord object with hash 30d27a2bdab7c6f0ab905ba46d028d21f465235b and elements
+    ## A disord object with hash e3b8bb382f4b77b5360ffe899732689687c4417f and elements
     ## [1]  4 99  1  2  3  4 99  1
     ## (in some order)
 
@@ -62,7 +62,7 @@ examine `ind` directly, we see:
 ind
 ```
 
-    ## A disind object with hash a44b8ffa2dd7bfb8f29e69e02c01678f8685cb7f and 2 (implementation-specific) elements
+    ## A disind object with hash 2e68f47dc986da907922998c4a26389c6887660a and 2 (implementation-specific) elements
 
 which correctly says that the elements of `ind` are
 implementation-specific. However, the main application of `disindex`
@@ -75,7 +75,7 @@ dl <- sapply(d,function(x){seq(from=5,to=x)})
 dl
 ```
 
-    ## A disord object with hash 5f1fc3292802a8a925a33452e0919dd949c6f7a5 and elements
+    ## A disord object with hash aab3c2bb21106aec6fa7eff852067b2877808590 and elements
     ## [[1]]
     ## [1] 5 4
     ## 
