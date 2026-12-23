@@ -493,3 +493,8 @@ setGeneric("jitter")
 setMethod("jitter", "disord", function(x, factor=1, amount=NULL){
     disord(jitter(elements(x), factor=factor, amount=amount), h = hash(x))
 } )
+
+#' @export
+`sha1.disord` <- function(x, digits = 14L, zapsmall = 7L, ..., algo = "sha1"){
+    sha1(list(elements(x), hash(x)), digits = digits, zapsmall = zapsmall, ..., algo = algo)
+}
