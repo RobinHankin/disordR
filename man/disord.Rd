@@ -8,6 +8,7 @@
 \alias{disord}
 \alias{elements}
 \alias{disord<-}
+\alias{sha1.disord}
 \title{Functionality for \code{disord} objects}
 \description{
   Allows arithmetic operators to be used for disord objects; the
@@ -23,6 +24,7 @@ hash(x)
 hashcal(x,ultra_strict=FALSE)
 disord(v,h,drop=TRUE)
 elements(x)
+\method{sha1}{disord}(x, digits = 14L, zapsmall = 7L, ..., algo = "sha1")
 }
 \arguments{
   \item{x}{Object of class \code{disord}}
@@ -35,6 +37,7 @@ elements(x)
     just \code{x} to generate the hash, and \code{TRUE} meaning to use
     the date and a random number as well [this ensures that the hash is
     generated only once]}
+  \item{digits, zapsmall, algo, ...}{Arguments passed to \code{digest::sha1()}}
 }
 \details{
 
@@ -64,6 +67,10 @@ elements(x)
 
   Function \code{elements()} takes a \code{disord} and returns a regular
   \R object, typically a vector or a list.
+
+  Method \code{sha1.disord()} enables \code{digest::sha1()} to hash
+  \code{disord} objects (including nested \code{disord} objects whose
+  elements are themselves \code{disord} objects).
    
 }
 \value{Boolean, hash code, or object of class \code{disord} as

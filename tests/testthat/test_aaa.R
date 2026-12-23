@@ -233,6 +233,17 @@ test_that("disordR", {
   a <- disord(1:7)
   expect_true(all(abs(jitter(a,amount=1e-5) - a) < 0.1))
   expect_error(a + jitter(disord(rnorm(length(a)))))
+
+  ## Issue #21: disord objects containing disord elements
+  expect_silent(d <- disord(list(disord(1:3), disord(5:8), disord(8:18))))
+  expect_true(is.disord(d))
+  expect_true(length(d) == 3)
+  expect_true(all(sapply(d, is.disord)))
+  expect_silent(disord(list(disord(1:3), disord(list(disord(5:8), disord(8:18))))))
+  expect_silent(digest::sha1(disord(1:3)))
+  expect_silent(digest::sha1(disord(1:3), algo = "md5"))
+  expect_false(identical(digest::sha1(disord(1:3)), digest::sha1(disord(1:3))))
+  expect_false(identical(digest::sha1(disord(1:3)), digest::sha1(1:3)))
   
 })
 
